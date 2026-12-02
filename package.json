@@ -1,0 +1,13 @@
+{
+  "name": "biology-lab-learning-local",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Windows local biology experiment learning app connected to AnythingLLM",
+  "scripts": {
+    "start": "node server.js",
+    "check": "node --check server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
