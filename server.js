@@ -793,6 +793,8 @@ server.on("error", (error) => {
   process.exit(1);
 });
 
-server.listen(PORT, "127.0.0.1", () => {
-  console.log(`생물 실험 학습: http://127.0.0.1:${PORT}`);
+const port = process.env.PORT || 8080;
+
+server.listen(port, "0.0.0.0", () => {
+  console.log(`생물 실험 학습 서버 실행: 포트 ${port}`);
 });
